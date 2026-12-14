@@ -1,0 +1,212 @@
+@import url(https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;800;900&display=swap);
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+.site-logo {
+  cursor: pointer;
+}
+.nav-item {
+}
+.items {
+  display: flex;
+  gap: 32px;
+}
+/* Menyu nomlarining o‘ziga stil */
+.navbar-item a {
+  display: inline-block;
+  text-decoration: none;
+  color: #1f2937;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+/* Ustiga borganda (hover) */
+.navbar-item a:hover {
+  color: #4f46e5;
+  background-color: rgba(79, 70, 229, 0.08);
+}
+
+/* Login menyu nomini alohida ajratish uchun */
+.navbar-item.login a {
+  background-color: #4f46e5;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 8px 16px;
+}
+
+.navbar-item.login a:hover {
+  background-color: #4338ca;
+  color: #ffffff;
+}
+/* .login {
+} */
+
+/* /////////////// Hero \\\\\\\\\\\\\\\ */
+.header-content {
+  background-image: linear-gradient(to right, rgba(241, 241, 254, 1));
+}
+.wrapper {
+  display: flex;
+  gap: 48px;
+  align-items: center;
+  justify-content: center;
+  padding-top: 138px;
+  padding-bottom: 138px;
+}
+.left-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 584px;
+}
+.right-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  img {
+    white-space: nowrap;
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease,
+      opacity 0.2s ease;
+  }
+  img:hover {
+    transform: translateY(-1px);
+    opacity: 0.97;
+  }
+
+  img:active {
+    transform: translateY(0);
+  }
+}
+
+.title {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 60px;
+  line-height: 60px;
+  letter-spacing: -1.5px;
+  vertical-align: middle;
+  span {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 60px;
+    line-height: 60px;
+    letter-spacing: -1.5px;
+    vertical-align: middle;
+
+    background: linear-gradient(
+      135deg,
+      rgba(37, 40, 225, 1) 0%,
+      rgba(133, 36, 229, 1) 100%
+    );
+    background: linear-gradient(
+      135deg,
+      rgba(37, 40, 225, 1) 0%,
+      rgba(133, 36, 229, 1) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+.text {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  vertical-align: middle;
+  color: rgba(107, 114, 128, 1);
+}
+.btns {
+  display: flex;
+  gap: 16px;
+}
+.posts-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 32px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(
+    90deg,
+    rgba(67, 70, 239, 1) 0%,
+    rgba(133, 36, 229, 1) 100%
+  );
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 10px 25px rgba(67, 70, 239, 0.25);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.posts-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px rgba(67, 70, 239, 0.35);
+  opacity: 0.97;
+}
+
+.posts-btn:active {
+  transform: translateY(0);
+}
+
+.posts-btnimg,
+.posts-btn svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.start-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 12px 34px;
+  border-radius: 12px;
+  border: 2px solid rgba(229, 231, 235, 1);
+
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  background-color: rgba(255, 255, 255, 1);
+
+  white-space: nowrap;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.start-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px rgba(255, 255, 255, 1);
+  opacity: 0.97;
+}
+
+.start-btn:active {
+  transform: translateY(0);
+}
