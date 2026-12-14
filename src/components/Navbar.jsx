@@ -1,4 +1,4 @@
-import SiteLogo from "../assets/image/link.svg";
+import SiteLogo from "../assets/image/Link.svg";
 import { Link } from "react-router-dom";
 import "../App.css";
 
