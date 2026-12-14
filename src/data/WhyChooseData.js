@@ -1,6 +1,6 @@
-import overlayIcon from "../assets\\image/Overlay (2).svg";
-import svgIcon from "../assets\\image/SVG.svg";
-import settingsIcon from "../assets\\image/settings.svg";
+import overlayIcon from "../assets/image/Overlay (2).svg";
+import svgIcon from "../assets/image/SVG.svg";
+import settingsIcon from "../assets/image/settings.svg";
 
 const whyChooseData = [
   {

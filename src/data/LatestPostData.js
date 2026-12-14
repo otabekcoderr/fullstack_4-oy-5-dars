@@ -1,6 +1,6 @@
-import future from "../assets\\image\\The Future of Web Development.svg";
-import mastering from "../assets\\image\\Mastering Productivity.svg";
-import design from "../assets\\image\\Design Principles That Matter.png";
+import future from "../assets/image/The Future of Web Development.svg";
+import mastering from "../assets/image/Mastering Productivity.svg";
+import design from "../assets/image/Design Principles That Matter.png";
 
 export const latestPosts = [
   {
