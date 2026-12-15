@@ -22,7 +22,7 @@ function LatestPosts() {
 
           <div className="ltsPost-items">
             {latestPosts.map((item) => (
-              <div className="lts-item">
+              <div key={item.id} className="lts-item">
                 <div className="lts-img">
                   <img src={item.image} alt={item.title} />
                   <span className="lts-category">{item.category}</span>
