@@ -1,4 +1,10 @@
+import PostsTitle from "../../components/posts/PostsTitle";
+
 function Posts() {
-  return <div>Posts</div>;
+  return (
+    <>
+      <PostsTitle />
+    </>
+  );
 }
 export default Posts;

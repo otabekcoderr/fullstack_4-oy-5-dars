@@ -28,7 +28,7 @@ function Footer() {
               <h2 className="links-title">Quick Links</h2>
               <ul className="link-items">
                 <li className="link-item">
-                  <Link to="/home">Home</Link>
+                  <Link to="/">Home</Link>
                 </li>
                 <li className="link-item">
                   <Link to="/posts">Posts</Link>

@@ -13,13 +13,13 @@ function Navbar() {
           <div className="nav-item">
             <ul className="items">
               <li className="navbar-item">
-                <Link to="/home">Home</Link>
+                <Link to="/">Home</Link>
               </li>
               <li className="navbar-item">
                 <Link to="/posts">Posts</Link>
               </li>
               <li className="navbar-item login">
-                <Link to="/login">Login</Link>
+                <Link to="/auth">Login</Link>
               </li>
             </ul>
           </div>

@@ -1,0 +1,77 @@
+.posts {
+  background: linear-gradient(
+    to right,
+    rgba(241, 241, 254, 1),
+    rgba(247, 241, 253, 1)
+  );
+}
+
+.posts-wrapper {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding-top: 95px;
+  padding-bottom: 95px;
+}
+
+.posts-title {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 60px;
+  line-height: 60px;
+  letter-spacing: -1.5px;
+  text-align: center;
+  vertical-align: middle;
+
+  color: rgba(15, 23, 41, 1);
+}
+.posts-text {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 28px;
+  text-align: center;
+  vertical-align: middle;
+  padding-top: 16px;
+
+  color: rgba(107, 114, 128, 1);
+}
+.search {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 580px;
+  gap: 12px;
+  border-radius: 10px;
+  padding: 15px;
+  border: 2px solid #e5e7eb;
+  margin-top: 32px;
+  background-color: rgba(255, 255, 255, 0.8);
+  input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    font-weight: 400;
+    color: #111827;
+    font-family:
+      -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  input::placeholder {
+    color: #6b7280;
+    opacity: 1;
+  }
+}
+.sarch-icon-img {
+  img {
+    width: 20px;
+    height: 20px;
+    object-fit: cover;
+    display: block;
+  }
+}
