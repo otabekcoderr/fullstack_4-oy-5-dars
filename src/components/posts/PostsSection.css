@@ -108,6 +108,14 @@
   flex: 1;
 }
 
+.date {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.calendar-icon {
+  width: 16px;
+}
 .post-date {
   margin: 0 0 8px;
   font-size: 12px;

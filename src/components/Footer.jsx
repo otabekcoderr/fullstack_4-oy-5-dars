@@ -31,7 +31,7 @@ function Footer() {
                   <Link to="/">Home</Link>
                 </li>
                 <li className="link-item">
-                  <Link to="/posts">Posts</Link>
+                  <Link to="/posts/:id">Posts</Link>
                 </li>
                 <li className="link-item">
                   <Link to="/login">Login</Link>

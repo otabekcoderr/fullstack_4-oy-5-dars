@@ -1,4 +1,6 @@
+import PostDetail from "../../components/posts/PostBody";
+
 function PostDetails() {
-  return <div>PostDetails</div>;
+  return <PostDetail></PostDetail>;
 }
 export default PostDetails;

@@ -15,9 +15,6 @@ import Dashboard from "./pages/admin/Dashboard";
 
 import CreatePost from "./pages/admin/CreatePosts";
 
-//components
-// import Header from "./components/Header";
-
 const routes = createBrowserRouter([
   {
     path: "/",
@@ -28,11 +25,11 @@ const routes = createBrowserRouter([
         element: <Home></Home>,
       },
       {
-        path: "posts",
+        path: "posts/:id",
         element: <Posts></Posts>,
       },
       {
-        path: "postDetails",
+        path: "postDetails/:id",
         element: <PostDetails></PostDetails>,
       },
     ],
