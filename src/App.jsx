@@ -14,6 +14,7 @@ import Login from "./pages/auth/Login";
 import Dashboard from "./pages/admin/Dashboard";
 
 import CreatePost from "./pages/admin/CreatePosts";
+import ProtectedRoute from "./components/ProtectedRoute";
 
 const routes = createBrowserRouter([
   {
@@ -36,7 +37,11 @@ const routes = createBrowserRouter([
   },
   {
     path: "/admin",
-    element: <AdminLayout />,
+    element: (
+      <ProtectedRoute>
+        <AdminLayout />
+      </ProtectedRoute>
+    ),
     children: [
       {
         index: true,
