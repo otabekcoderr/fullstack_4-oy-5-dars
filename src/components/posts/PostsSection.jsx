@@ -21,6 +21,7 @@ function PostsSection() {
         }
 
         let data = await res.json();
+
         setState(data.posts);
       } catch (error) {
         toast(error);

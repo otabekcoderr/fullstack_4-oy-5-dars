@@ -13,7 +13,8 @@ import PostDetails from "./pages/public/PostDetails";
 import Login from "./pages/auth/Login";
 import Dashboard from "./pages/admin/Dashboard";
 
-import CreatePost from "./pages/admin/CreatePosts";
+import AdminPosts from "./pages/admin/AdminPosts";
+import CreatePosts from "./pages/admin/CreatePosts";
 import ProtectedRoute from "./components/ProtectedRoute";
 
 const routes = createBrowserRouter([
@@ -48,8 +49,16 @@ const routes = createBrowserRouter([
         element: <Dashboard />,
       },
       {
-        path: "postCreate",
-        element: <CreatePost></CreatePost>,
+        path: "/admin/dashboard",
+        element: <Dashboard />,
+      },
+      {
+        path: "/admin/adminpost",
+        element: <AdminPosts />,
+      },
+      {
+        path: "/admin/createpost",
+        element: <CreatePosts />,
       },
     ],
   },

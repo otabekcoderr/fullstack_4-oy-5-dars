@@ -1,4 +1,3 @@
-function CreatePosts() {
-  return <div>CreatePosts</div>;
-}
-export default CreatePosts;
+import { memo } from "react";
+function CreatePosts() {}
+export default memo(CreatePosts);
