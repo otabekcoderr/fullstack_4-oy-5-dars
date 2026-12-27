@@ -11,6 +11,7 @@ import onPosts from "../../assets/image/on-posts.svg";
 // Library
 import { NavLink } from "react-router-dom";
 import { memo } from "react";
+import { Link } from "react-router-dom";
 
 const navItems = [
   {
@@ -38,7 +39,9 @@ function AdminNavbar() {
     <nav>
       <div className="flex h-screen flex-col items-start !p-6 ">
         <div className="site-logo flex flex-col gap-1">
-          <img src={Logo} alt="site logo" />
+          <Link to="/">
+            <img src={Logo} alt="site logo" />
+          </Link>
           <p className="text-[14px] text-[rgba(107,114,128,1)] font-normal">
             Admin Panel
           </p>

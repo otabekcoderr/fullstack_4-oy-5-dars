@@ -30,7 +30,30 @@ function Dashboard() {
 
     getData();
   }, []);
-  console.log(state);
+
+  async function delPost(id) {
+    try {
+      let token = localStorage.getItem("token");
+      let res = await fetch(
+        `https://blogify-oquvchi.vercel.app/api/posts/${id}`,
+        {
+          method: "DELETE",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${token}`,
+          },
+        },
+      );
+      if (res.ok) {
+        toast("Muvaffaqiyatli o'chirildi");
+        setState(state.filter((item) => item.id !== id));
+      } else {
+        throw new Error("Beckend bilan muammo bo'ldi");
+      }
+    } catch (error) {
+      toast(error);
+    }
+  }
 
   //   state.forEach((element) => {
   //     if (element.category) {
@@ -172,6 +195,9 @@ function Dashboard() {
                           <button
                             type="button"
                             className="text-[#EF4444] hover:underline"
+                            onClick={() => {
+                              delPost(item.id);
+                            }}
                           >
                             Delete
                           </button>

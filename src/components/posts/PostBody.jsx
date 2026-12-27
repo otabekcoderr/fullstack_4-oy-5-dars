@@ -51,7 +51,6 @@ function PostDetail() {
         let data = await res.json();
         let new_arr = [];
         new_arr.push(...data.posts.slice(Number(id), Number(id) + 2));
-        console.log(new_arr);
 
         setRelatedState(new_arr);
       } catch (error) {
@@ -80,7 +79,7 @@ function PostDetail() {
   return (
     <>
       <section className="postBody container">
-        <Link to="/posts/:id">
+        <Link to="/posts">
           <p className="back-post">{"<- Back to Posts"}</p>
         </Link>
 
@@ -120,9 +119,9 @@ function PostDetail() {
                           </span>
                         </div>
                         <div className="rPost-about">
-                          <div className="rPost-date">
+                          <div className="rPost-date rPost-data">
                             <img src={calendar} alt="calendar-svg" />
-                            <p className="post-date">{`${months[date.getMonth(item.createdAt.slice(0, 10))].slice(0, 3)} ${date.getDate(item.createdAt)}, ${date.getFullYear(item.createdAt)}`}</p>
+                            <p className="post-date">{`${months[new Date(item.createdAt).getMonth()].slice(0, 3)} ${new Date(item.createdAt).getDate()}, ${new Date(item.createdAt).getFullYear()}`}</p>
                           </div>
                           <h4 className="rPost-title">{item.title}</h4>
                           <p className="rPost-text">{item.excerpt}</p>

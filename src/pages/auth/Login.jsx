@@ -51,11 +51,14 @@ function Login() {
         <ToastContainer position="top-center"></ToastContainer>
         <div className="left-login w-full lg:w-1/2 py-12 px-6 md:px-12 flex flex-col items-center justify-center">
           <div className="w-full max-w-md flex gap-8 flex-col">
-            <img
-              className="text-[12px] w-24 font-medium text-start"
-              src={siteLogo}
-              alt="site logo"
-            />
+            <Link to="/">
+              <img
+                className="text-[12px] w-24 font-medium text-start"
+                src={siteLogo}
+                alt="site logo"
+              />
+            </Link>
+
             <p className="ml-4 cursor-pointer">
               <Link to="/">{"<- Back to Home"}</Link>
             </p>

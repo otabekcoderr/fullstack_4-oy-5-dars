@@ -31,21 +31,21 @@ function Footer() {
                   <Link to="/">Home</Link>
                 </li>
                 <li className="link-item">
-                  <Link to="/posts/:id">Posts</Link>
+                  <Link to="/posts">Posts</Link>
                 </li>
                 <li className="link-item">
-                  <Link to="/login">Login</Link>
+                  <Link to="/auth">Login</Link>
                 </li>
               </ul>
             </div>
 
             {/* footer-social */}
-            <div className="footer-social">
+            <div className="footer-social ">
               <h2 className="social-title">Connect</h2>
-              <div className="links">
-                <a href="https://x.com/">
+              <div className="links ">
+                <div>
                   <img src={twitter} alt="twitter" />
-                </a>
+                </div>
                 <a href="https://github.com/">
                   <img src={github} alt="github" />
                 </a>

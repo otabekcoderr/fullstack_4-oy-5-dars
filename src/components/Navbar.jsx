@@ -3,12 +3,15 @@ import { Link } from "react-router-dom";
 import "../App.css";
 
 function Navbar() {
+  let token = localStorage.getItem("token");
   return (
     <>
       <section>
         <nav className="navbar container">
           <div className="site-logo">
-            <img src={SiteLogo} alt="Site logo" />
+            <Link to="/">
+              <img src={SiteLogo} alt="Site logo" />
+            </Link>
           </div>
           <div className="nav-item">
             <ul className="items">
@@ -16,10 +19,14 @@ function Navbar() {
                 <Link to="/">Home</Link>
               </li>
               <li className="navbar-item">
-                <Link to="/posts/:id">Posts</Link>
+                <Link to="/posts">Posts</Link>
               </li>
               <li className="navbar-item login">
-                <Link to="/auth">Login</Link>
+                {token == undefined ? (
+                  <Link to="/auth">Login</Link>
+                ) : (
+                  <Link to="/admin">Dashboard</Link>
+                )}
               </li>
             </ul>
           </div>

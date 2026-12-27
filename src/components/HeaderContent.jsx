@@ -1,6 +1,8 @@
 import strelka from "../assets/image/strelka.svg";
 import Hero_Image from "../assets/image/Hero illustration.png";
 
+import { Link } from "react-router-dom";
+
 function HeaderContent() {
   return (
     <>
@@ -17,9 +19,14 @@ function HeaderContent() {
 
             <div className="btns">
               <button className="posts-btn">
-                Explore Posts <img src={strelka} alt="strelka" />
+                <Link className="flex gap-1" to="/posts">
+                  Explore Posts <img src={strelka} alt="strelka" />
+                </Link>
               </button>
-              <button className="start-btn">Get Started</button>
+              <button className="start-btn">
+                {" "}
+                <Link to="/auth">Get Started</Link>
+              </button>
             </div>
           </div>
           <div className="right-wrapper">

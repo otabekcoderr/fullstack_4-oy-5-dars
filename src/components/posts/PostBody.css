@@ -2,8 +2,6 @@ body {
   font-family: "Inter", sans-serif;
 }
 
-.postBody {
-}
 .back-post {
   padding: 35px;
   padding-left: 24px;
@@ -16,8 +14,6 @@ body {
   text-align: left;
   vertical-align: middle;
   color: rgba(15, 23, 41, 1);
-}
-.postContent {
 }
 .post-category {
   width: fit-content;
@@ -121,8 +117,6 @@ body {
   gap: 24px;
   margin-bottom: 64px;
 }
-.container {
-}
 .rPost-items {
   width: 100%;
 }
@@ -204,6 +198,27 @@ body {
 }
 .rPost_readmore:hover {
   text-decoration: underline;
+}
+.rPost-data,
+.rPost-date {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.rPost-data img,
+.rPost-date img {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  display: block;
+}
+
+.rPost-data .post-date,
+.rPost-date .post-date {
+  margin: 0;
+  line-height: 16px;
 }
 
 @media (max-width: 960px) {
