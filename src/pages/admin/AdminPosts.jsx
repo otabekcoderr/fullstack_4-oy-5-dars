@@ -57,24 +57,26 @@ function AdminPosts() {
 
   return (
     <>
-      <div className="wrapperpost py-10 px-20 flex flex-col w-full gap-5">
-        <div className="head flex justify-between items-center">
+      <div className="wrapperpost py-6 px-4 sm:px-6 lg:py-10 lg:px-10 flex flex-col w-full gap-5">
+        <div className="head flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4">
           <div className="head-text">
-            <h1 className="text-[30px] font-[700]">Create Post</h1>
-            <p className="text-4 font-normal text-[#6B7280]">
+            <h1 className="text-[26px] sm:text-[30px] font-[700]">
+              Manage Posts
+            </h1>
+            <p className="text-sm sm:text-base font-normal text-[#6B7280]">
               Manage, edit, and organize all your blog articles.
             </p>
           </div>
-          <div>
-            <Link to="/admin/createpost">
-              <button className="max-w-42.75 w-full border-none bg-[#4346EF] py-3 px-6 rounded-xl text-white text-[14px] font-medium cursor-pointer disabled:opacity-60">
+          <div className="shrink-0">
+            <Link to="/admin/createpost" className="block w-full sm:w-auto">
+              <button className="w-full sm:w-auto border-none bg-[#4346EF] py-3 px-6 rounded-xl text-white text-[14px] font-medium cursor-pointer whitespace-nowrap disabled:opacity-60">
                 + Create Post
               </button>
             </Link>
           </div>
         </div>
         <div className="head-sort">
-          <div className="search">
+          <div className="search !mt-0 !max-w-[440px]">
             <div className="sarch-icon-img">
               <img src={searchIcon} alt="search btn icon" />
             </div>
@@ -88,8 +90,8 @@ function AdminPosts() {
           </div>
         </div>
 
-        <div className="max-h-[480px] w-full! overflow-y-auto overflow-x-auto overflow-hidden rounded-[8px] border border-[#F3F4F6]">
-          <table className="w-full!  border-collapse text-left">
+        <div className="max-h-[480px] w-full overflow-y-auto overflow-x-auto rounded-[8px] border border-[#F3F4F6]">
+          <table className="w-full min-w-[600px] border-collapse text-left">
             <thead className="sticky top-0 z-10 bg-[#F9FAFB] text-[13px] font-medium text-[#6B7280]">
               <tr className="border-b border-[#E5E7EB]">
                 <th className="py-3 px-4 font-medium">Title</th>

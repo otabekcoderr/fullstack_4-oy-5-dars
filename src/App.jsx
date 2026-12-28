@@ -16,6 +16,7 @@ import Dashboard from "./pages/admin/Dashboard";
 import AdminPosts from "./pages/admin/AdminPosts";
 import ProtectedRoute from "./components/ProtectedRoute";
 import CreatePost from "./pages/admin/CreatePost";
+import SignUpNotFound from "./pages/auth/SignUpNotFound";
 
 const routes = createBrowserRouter([
   {
@@ -71,6 +72,10 @@ const routes = createBrowserRouter([
         element: <Login></Login>,
       },
     ],
+  },
+  {
+    path: "/signup",
+    element: <SignUpNotFound />,
   },
 ]);
 

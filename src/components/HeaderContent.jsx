@@ -2,6 +2,7 @@ import strelka from "../assets/image/strelka.svg";
 import Hero_Image from "../assets/image/Hero illustration.png";
 
 import { Link } from "react-router-dom";
+import "../components/HomeContent.css";
 
 function HeaderContent() {
   return (
@@ -10,7 +11,9 @@ function HeaderContent() {
         <div className="wrapper container">
           <div className="left-wrapper">
             <h1 className="title">
-              Create, Read, <span>Inspire.</span>
+              <div className="title-div">
+                Create, Read, <span>Inspire.</span>
+              </div>
             </h1>
             <p className="text">
               Discover stories written by amazing people. Share your knowledge
@@ -18,15 +21,12 @@ function HeaderContent() {
             </p>
 
             <div className="btns">
-              <button className="posts-btn">
-                <Link className="flex gap-1" to="/posts">
-                  Explore Posts <img src={strelka} alt="strelka" />
-                </Link>
-              </button>
-              <button className="start-btn">
-                {" "}
-                <Link to="/auth">Get Started</Link>
-              </button>
+              <Link className="posts-btn" to="/posts">
+                Explore Posts <img src={strelka} alt="strelka" />
+              </Link>
+              <Link className="start-btn" to="/auth">
+                Get Started
+              </Link>
             </div>
           </div>
           <div className="right-wrapper">
@@ -34,7 +34,6 @@ function HeaderContent() {
           </div>
         </div>
       </section>
-      ;
     </>
   );
 }

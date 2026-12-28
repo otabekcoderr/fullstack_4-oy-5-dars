@@ -6,19 +6,27 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 16px;
   padding-top: 18px;
   padding-bottom: 18px;
 }
+
 .site-logo {
   cursor: pointer;
+  flex-shrink: 0;
 }
-.nav-item {
+
+.site-logo img {
+  display: block;
+  height: auto;
 }
+
 .items {
   display: flex;
-  gap: 32px;
+  align-items: center;
+  gap: 28px;
 }
-/* Menyu nomlarining o‘ziga stil */
+
 .navbar-item a {
   display: inline-block;
   text-decoration: none;
@@ -27,18 +35,17 @@ body {
   font-weight: 500;
   padding: 6px 10px;
   border-radius: 6px;
+  white-space: nowrap;
   transition:
     color 0.2s ease,
     background-color 0.2s ease;
 }
 
-/* Ustiga borganda (hover) */
 .navbar-item a:hover {
   color: #4f46e5;
   background-color: rgba(79, 70, 229, 0.08);
 }
 
-/* Login menyu nomini alohida ajratish uchun */
 .navbar-item.login a {
   background-color: #4f46e5;
   color: #ffffff;
@@ -50,89 +57,96 @@ body {
   background-color: #4338ca;
   color: #ffffff;
 }
-/* .login {
-} */
 
 /* /////////////// Hero \\\\\\\\\\\\\\\ */
 .header-content {
-  background-image: linear-gradient(to right, rgba(241, 241, 254, 1));
+  background-image: linear-gradient(
+    to right,
+    rgba(241, 241, 254, 1),
+    rgba(247, 241, 253, 1)
+  );
 }
+
 .wrapper {
   display: flex;
   gap: 48px;
   align-items: center;
-  justify-content: center;
-  padding-top: 138px;
-  padding-bottom: 138px;
+  justify-content: space-between;
+  padding-top: 112px;
+  padding-bottom: 112px;
 }
+
 .left-wrapper {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  width: 584px;
+  width: 100%;
+  max-width: 584px;
 }
+
 .right-wrapper {
   display: flex;
   align-items: center;
   justify-content: center;
-  img {
-    white-space: nowrap;
-    transition:
-      transform 0.2s ease,
-      box-shadow 0.2s ease,
-      opacity 0.2s ease;
-  }
-  img:hover {
-    transform: translateY(-1px);
-    opacity: 0.97;
-  }
+  width: 100%;
+  max-width: 520px;
+}
 
-  img:active {
-    transform: translateY(0);
-  }
+.right-wrapper img {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  display: block;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.right-wrapper img:hover {
+  transform: translateY(-1px);
+  opacity: 0.97;
+}
+
+.right-wrapper img:active {
+  transform: translateY(0);
 }
 
 .title {
   font-weight: 700;
-  font-style: Bold;
-  font-size: 60px;
-  line-height: 60px;
-  letter-spacing: -1.5px;
-  vertical-align: middle;
-  span {
-    font-weight: 700;
-    font-style: Bold;
-    font-size: 60px;
-    line-height: 60px;
-    letter-spacing: -1.5px;
-    vertical-align: middle;
-
-    background: linear-gradient(
-      135deg,
-      rgba(37, 40, 225, 1) 0%,
-      rgba(133, 36, 229, 1) 100%
-    );
-    background: linear-gradient(
-      135deg,
-      rgba(37, 40, 225, 1) 0%,
-      rgba(133, 36, 229, 1) 100%
-    );
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
+  font-size: clamp(32px, 5vw, 60px);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: #0f172a;
 }
+
+.title span {
+  font-weight: 700;
+  font-size: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  background: linear-gradient(
+    135deg,
+    rgba(37, 40, 225, 1) 0%,
+    rgba(133, 36, 229, 1) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 .text {
   font-weight: 400;
-  font-size: 20px;
-  line-height: 28px;
-  vertical-align: middle;
+  font-size: clamp(16px, 2vw, 20px);
+  line-height: 1.5;
   color: rgba(107, 114, 128, 1);
 }
+
 .btns {
   display: flex;
+  flex-wrap: wrap;
   gap: 16px;
 }
+
 .posts-btn {
   display: inline-flex;
   align-items: center;
@@ -170,7 +184,7 @@ body {
   transform: translateY(0);
 }
 
-.posts-btnimg,
+.posts-btn img,
 .posts-btn svg {
   width: 16px;
   height: 16px;
@@ -181,30 +195,142 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-
-  padding: 12px 34px;
+  height: 48px;
+  padding: 0 34px;
   border-radius: 12px;
   border: 2px solid rgba(229, 231, 235, 1);
-
-  font-family: Inter;
+  font-family: "Inter", sans-serif;
   font-weight: 500;
-  font-style: Medium;
   font-size: 16px;
   background-color: rgba(255, 255, 255, 1);
-
+  color: #111827;
   white-space: nowrap;
+  cursor: pointer;
   transition:
     transform 0.2s ease,
-    box-shadow 0.2s ease,
+    border-color 0.2s ease,
     opacity 0.2s ease;
 }
 
 .start-btn:hover {
   transform: translateY(-1px);
-  box-shadow: 0 14px 30px rgba(255, 255, 255, 1);
+  border-color: #d1d5db;
   opacity: 0.97;
 }
 
 .start-btn:active {
   transform: translateY(0);
+}
+
+img {
+  max-width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .wrapper {
+    gap: 32px;
+    padding-top: 84px;
+    padding-bottom: 84px;
+  }
+
+  .left-wrapper {
+    max-width: 50%;
+  }
+
+  .right-wrapper {
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    gap: 12px;
+  }
+
+  .items {
+    gap: 10px;
+  }
+
+  .navbar-item a {
+    padding: 6px 8px;
+    font-size: 14px;
+  }
+
+  .wrapper {
+    flex-direction: column;
+    gap: 36px;
+    padding-top: 56px;
+    padding-bottom: 56px;
+  }
+
+  .left-wrapper,
+  .right-wrapper {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .left-wrapper {
+    align-items: center;
+    text-align: center;
+  }
+
+  .text {
+    max-width: 540px;
+  }
+
+  .btns {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 520px) {
+  .navbar {
+    padding-top: 14px;
+    padding-bottom: 14px;
+  }
+
+  .site-logo img {
+    width: 96px;
+  }
+
+  .items {
+    gap: 4px;
+  }
+
+  .navbar-item a {
+    font-size: 13px;
+    padding: 6px 7px;
+  }
+
+  .navbar-item.login a {
+    padding: 7px 11px;
+  }
+
+  .wrapper {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    gap: 28px;
+  }
+
+  .btns {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .posts-btn,
+  .start-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 360px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .items {
+    justify-content: center;
+    gap: 4px;
+  }
 }

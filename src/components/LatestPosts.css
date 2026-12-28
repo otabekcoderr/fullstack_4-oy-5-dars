@@ -165,5 +165,10 @@
 
   .ltsPost-items {
     grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .lts-item {
+    min-width: 0;
   }
 }

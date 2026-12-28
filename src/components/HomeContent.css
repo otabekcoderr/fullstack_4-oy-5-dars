@@ -1,5 +1,5 @@
 .whyChoose {
-  padding: 128px 24px;
+  padding: 96px 24px;
 }
 
 .top-wrapper {
@@ -10,7 +10,7 @@
 
 .whyChoose_title {
   margin: 0 0 12px;
-  font-size: 32px;
+  font-size: clamp(26px, 3vw, 32px);
   font-weight: 700;
   color: #111827;
 }
@@ -28,7 +28,7 @@
 
 .why-choose-item {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
 }
 
@@ -75,23 +75,31 @@
   color: #6b7280;
 }
 
-/* Planshet va mobil moslashuv */
 @media (max-width: 900px) {
+  .whyChoose {
+    padding: 72px 24px;
+  }
+
   .why-choose-item {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 640px) {
   .whyChoose {
-    padding: 56px 16px;
+    padding: 52px 16px;
   }
 
-  .whyChoose_title {
-    font-size: 26px;
+  .top-wrapper {
+    margin-bottom: 32px;
   }
 
   .why-choose-item {
     grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .item {
+    padding: 22px;
   }
 }

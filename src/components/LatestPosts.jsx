@@ -44,7 +44,7 @@ function LatestPosts() {
 
   return (
     <>
-      <section>
+      <section className="container">
         <div className="latestPosts container">
           <div className="ltsPs-header">
             <div className="ltsPs-left">
@@ -53,11 +53,9 @@ function LatestPosts() {
             </div>
 
             <div className="ltsPs-right">
-              <button className="PostsAll_btn">
-                <Link to="\posts" className="flex gap-1">
-                  View All <img src={viewAll} alt="viewAll" />{" "}
-                </Link>
-              </button>
+              <Link to="/posts" className="PostsAll_btn">
+                View All <img src={viewAll} alt="viewAll" />
+              </Link>
             </div>
           </div>
 

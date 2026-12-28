@@ -1,7 +1,9 @@
 @import "tailwindcss";
 
+html,
 body {
   font-family: "Inter", sans-serif;
+  overflow-x: clip;
 }
 
 @layer base {
@@ -23,6 +25,7 @@ a {
 button {
   border: none;
 }
+
 .container {
   width: 100%;
   max-width: 1200px;
@@ -31,32 +34,39 @@ button {
   padding-left: 24px;
   padding-right: 24px;
 }
+
 .form {
   padding: 24px 32px;
   border: 1px solid rgba(229, 231, 235, 1);
   border-radius: 12px;
-
   max-width: 448px;
   width: 100%;
   margin-left: auto;
   margin-right: auto;
 }
+
 .login-p-text {
-  font-family: Inter;
+  font-family: "Inter", sans-serif;
   font-weight: 400;
-  font-style: Regular;
   font-size: 14px;
-  line-height: 28px;
-  letter-spacing: 0%;
+  line-height: 24px;
   text-align: center;
-  vertical-align: middle;
 }
+
 .create-post-text {
-  font-family: Inter;
+  font-family: "Inter", sans-serif;
   font-weight: 400;
-  font-style: Regular;
   font-size: 16px;
   line-height: 24px;
-  letter-spacing: 0%;
-  vertical-align: middle;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .form {
+    padding: 20px;
+  }
 }

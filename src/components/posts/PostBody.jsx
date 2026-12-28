@@ -108,7 +108,7 @@ function PostDetail() {
               </div>
               <div className="relatedPosts-wrapper">
                 <h1 className="relatedTitle">Related Posts</h1>
-                <div className="relatedPosts rPost-items container">
+                <div className="relatedPosts rPost-items">
                   {relatedate &&
                     relatedate.map((item) => (
                       <div key={item.id} className="rPost-item">

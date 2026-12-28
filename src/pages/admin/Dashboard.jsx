@@ -62,18 +62,15 @@ function Dashboard() {
   //   });
   return (
     <>
-      <section className="flex my-8! mx-20! flex-col w-full">
+      <section className="flex flex-col w-full px-4 py-6 sm:px-6 lg:px-10 lg:py-8">
         <ToastContainer position="top-right"></ToastContainer>
         <div>
-          <p className="text-[30px] font-bold">Dashboard</p>
-          <p className="text-4 font-normal text-[#6B7280] !mt-2 !mb-8">
+          <p className="text-[26px] sm:text-[30px] font-bold">Dashboard</p>
+          <p className="text-sm sm:text-base font-normal text-[#6B7280] mt-2 mb-6 sm:mb-8">
             Welcome back! Here's an overview of your blog.
           </p>
         </div>
-        <div
-          key={state.id}
-          className="grid w-full min-[1225px]:grid-cols-4 max-[1225px]:grid-cols-2 gap-6"
-        >
+        <div className="grid w-full grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-6">
           {/* 1 */}
           <div className=" flex item-wrapper p-6.5!  w-full  justify-between border-3 border-solid  border-[#F9F9F9] rounded-[12px]">
             <div className="left">
@@ -139,9 +136,9 @@ function Dashboard() {
         </div>
 
         {/* Recent Posts  */}
-        <div className="w-full rounded-[12px] border border-[#E5E7EB] bg-white p-6 mt-8">
+        <div className="w-full rounded-[12px] border border-[#E5E7EB] bg-white p-4 sm:p-6 mt-6 sm:mt-8">
           {/* Header */}
-          <div className="mb-6">
+          <div className="mb-4 sm:mb-6">
             <h2 className="text-[18px] font-bold text-[#111827]">
               Recent Posts
             </h2>
